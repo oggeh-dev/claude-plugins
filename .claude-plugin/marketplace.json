@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "OGGEH's Claude Code plugins.",
-    "version": "0.3.1"
+    "version": "0.4.0"
   },
   "plugins": [
     {
@@ -63,6 +63,34 @@
         "rate-limit",
         "safety",
         "budget"
+      ]
+    },
+    {
+      "name": "oggeh-ai",
+      "source": {
+        "source": "github",
+        "repo": "oggeh-dev/oggeh-ai"
+      },
+      "description": "Build a website and manage its content on OGGEH, from a conversation.",
+      "version": "0.1.0",
+      "author": {
+        "name": "OGGEH, Inc"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/oggeh-dev/oggeh-ai",
+      "repository": "https://github.com/oggeh-dev/oggeh-ai",
+      "keywords": [
+        "website",
+        "cms",
+        "content",
+        "design",
+        "oggeh"
+      ],
+      "category": "design",
+      "tags": [
+        "website",
+        "cms",
+        "content"
       ]
     }
   ]
