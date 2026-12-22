@@ -68,8 +68,8 @@
     {
       "name": "oggeh-ai",
       "source": {
-        "source": "github",
-        "repo": "oggeh-dev/oggeh-ai"
+        "source": "url",
+        "url": "https://github.com/oggeh-dev/oggeh-ai.git"
       },
       "description": "Build a website and manage its content on OGGEH, from a conversation.",
       "version": "0.1.0",
